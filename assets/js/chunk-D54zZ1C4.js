@@ -1,0 +1,1 @@
+import{B as a}from"./chunk-C5zuFXgD.js";import{g as s,a as e,w as o,r,o as t,j as c}from"./index-CkVff_DQ.js";const n={class:"container"},l={__name:"css",setup:l=>(l,i)=>{const m=r("a-card");return t(),s("div",n,[e(a,{overlayShow:""}),e(m,{title:"CSS",class:"mb_2",hoverable:!0},{default:o((()=>[c(" CSS ")])),_:1})])}};export{l as default};
