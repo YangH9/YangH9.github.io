@@ -1,1 +1,0 @@
-import{B as a}from"./chunk-C5zuFXgD.js";import{g as s,a as e,w as o,r,o as t,j as n}from"./index-CkVff_DQ.js";const m={class:"container"},c={__name:"npm",setup:c=>(c,l)=>{const p=r("a-card");return t(),s("div",m,[e(a,{overlayShow:""}),e(p,{title:"npm常用命令",class:"mb_2",hoverable:!0},{default:o((()=>[n(" npm常用命令 ")])),_:1})])}};export{c as default};
