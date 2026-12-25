@@ -1,0 +1,1 @@
+import{B as a}from"./chunk-siq82qPa.js";import{g as s,a as e,w as r,r as t,o,j as c}from"./index-CEHQQzzB.js";const n={class:"container"},i={__name:"ecma-script",setup:i=>(i,l)=>{const m=t("a-card");return o(),s("div",n,[e(a,{overlayShow:""}),e(m,{title:"ECMASCRIPT",class:"mb_2",hoverable:!0},{default:r((()=>[c(" ECMASCRIPT ")])),_:1})])}};export{i as default};

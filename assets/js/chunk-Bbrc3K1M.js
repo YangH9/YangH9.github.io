@@ -1,1 +1,0 @@
-import{B as a}from"./chunk-CHkH5YrY.js";import{g as s,a as e,w as o,r,o as t,j as c}from"./index-Bo7jxqxn.js";const n={class:"container"},i={__name:"basic",setup:i=>(i,l)=>{const m=r("a-card");return t(),s("div",n,[e(a,{overlayShow:""}),e(m,{title:"入门级基础知识",class:"mb_2",hoverable:!0},{default:o((()=>[c(" 入门级基础知识 ")])),_:1})])}};export{i as default};

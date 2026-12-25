@@ -1,0 +1,1 @@
+import{B as a}from"./chunk-siq82qPa.js";import{g as s,a as t,w as r,r as e,o,j as c}from"./index-CEHQQzzB.js";const i={class:"container"},n={__name:"git",setup:n=>(n,l)=>{const m=e("a-card");return o(),s("div",i,[t(a,{overlayShow:""}),t(m,{title:"ECMAScript",class:"mb_2",hoverable:!0},{default:r((()=>[c(" ECMAScript ")])),_:1})])}};export{n as default};
