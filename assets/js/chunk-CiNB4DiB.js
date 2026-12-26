@@ -1,1 +1,0 @@
-import{B as a}from"./chunk-BEG58BWH.js";import{g as s,a as o,w as t,r as n,o as e,j as r}from"./index-ja1ohAwz.js";const c={class:"container"},i={__name:"function",setup:i=>(i,u)=>{const f=n("a-card");return e(),s("div",c,[o(a,{overlayShow:""}),o(f,{title:"function",class:"mb_2",hoverable:!0},{default:t((()=>[r(" function ")])),_:1})])}};export{i as default};

@@ -1,1 +1,0 @@
-import{B as a}from"./chunk-BEG58BWH.js";import{g as s,a as o,w as e,r,o as t,j as n}from"./index-ja1ohAwz.js";const c={class:"container"},m={__name:"command",setup:m=>(m,l)=>{const d=r("a-card");return t(),s("div",c,[o(a,{overlayShow:""}),o(d,{title:"常用命令汇总",class:"mb_2",hoverable:!0},{default:e((()=>[n(" 常用命令汇总 ")])),_:1})])}};export{m as default};
