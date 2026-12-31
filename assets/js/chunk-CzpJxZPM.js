@@ -1,0 +1,1 @@
+import{I as t,J as e,Q as r,aG as s}from"./index-ChicN8Jw.js";const o={__name:"RouterViewBox",props:{url:String},setup(o){const a=o;return(o,u)=>{const n=s("RouterView");return a.url===o.$route.path?t(o.$slots,"default",{key:0}):(e(),r(n,{key:1}))}}};export{o as _};
